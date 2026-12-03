@@ -1,0 +1,36 @@
+{
+  "checks": [
+    {
+      "check": "context HTTP success",
+      "passed": true,
+      "details": "32 of 32 returned 200"
+    },
+    {
+      "check": "chat HTTP success",
+      "passed": true,
+      "details": "32 of 32 returned 200"
+    },
+    {
+      "check": "malformed context request is handled",
+      "passed": true,
+      "details": "HTTP 400 in 0.14s"
+    },
+    {
+      "check": "context response coverage",
+      "passed": true,
+      "details": "32 of 32 questions returned contexts"
+    }
+  ],
+  "context_latency_seconds": {
+    "mean": 0.4358224687500183,
+    "median": 0.38716109999973014,
+    "p95": 0.44000429999960033,
+    "max": 2.022750200000246
+  },
+  "chat_latency_seconds": {
+    "mean": 1.1285989437500064,
+    "median": 1.034507200000462,
+    "p95": 1.8155510999995386,
+    "max": 2.1585863999998764
+  }
+}

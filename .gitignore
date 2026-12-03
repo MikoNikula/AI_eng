@@ -1,0 +1,17 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Evaluation output
+data/raw_responses/cache/
+*.log
+
+# Office temporary files
+~$*
